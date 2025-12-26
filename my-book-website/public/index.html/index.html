@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="auto">
+<head>
+    <meta charset="UTF-8">
+    <title>Boundaries of Mind</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <style>
+        .lang-switcher { position: fixed; top: 20px; right: 20px; z-index: 1000; }
+        .lang-btn { background: white; border: 2px solid #2c3e50; border-radius: 50%; 
+                   width: 40px; height: 40px; display: inline-flex; align-items: center; 
+                   justify-content: center; cursor: pointer; margin: 0 5px; }
+    </style>
+</head>
+<body>
+    <div class="lang-switcher" id="langSwitcher">
+        <button class="lang-btn" onclick="changeLanguage('en')">EN</button>
+        <button class="lang-btn" onclick="changeLanguage('ru')">RU</button>
+    </div>
+    
+    <header class="header">
+        <h1 data-i18n="hero.title">Thinking in the Age of Algorithms</h1>
+        <p data-i18n="hero.subtitle">A book for those who want to understand</p>
+        <a href="#chapter1" class="btn" data-i18n="hero.readFree">Read Free Chapter</a>
+    </header>
+    
+    <section id="chapter1">
+        <h2 data-i18n="chapters.chapter1.title">Chapter 1: The Illusion of Transparency</h2>
+        <p data-i18n="chapters.chapter1.content">Content will appear here...</p>
+    </section>
+    
+    <script src="/js/i18n.js"></script>
+    <script>
+        function changeLanguage(lang) {
+            localStorage.setItem('language', lang);
+            window.location.reload();
+        }
+    </script>
+</body>
+</html>

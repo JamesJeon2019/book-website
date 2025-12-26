@@ -1,0 +1,13 @@
+{
+    "hero": {
+        "title": "Thinking in the Age of Algorithms",
+        "subtitle": "A book for those who want to understand, not just use",
+        "readFree": "Read Free Chapter"
+    },
+    "chapters": {
+        "chapter1": {
+            "title": "Chapter 1: The Illusion of Transparency",
+            "content": "We live in strange times. We have more data than ever, yet smart people feel confused, delegating decisions to algorithms..."
+        }
+    }
+}
